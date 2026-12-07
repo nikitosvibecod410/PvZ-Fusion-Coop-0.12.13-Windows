@@ -1,34 +1,30 @@
 ![PvZ Fusion 4.1 Co-op Cover](cover.png)
 
-# PvZ Fusion Co-op 0.13.4 — Мультиплеер / Кооператив мод для Plants vs. Zombies Fusion 4.1 (Windows)
+# PvZ Fusion Co-op 0.13.5 — Русский / Мультиплеер мод для Plants vs. Zombies Fusion 4.1 (Windows)
 
-Готовая сборка **PvZ Fusion 4.1 + PvZ Fusion Co-op v0.13.4** для совместной игры на **2–4 игроков** по сети (Radmin VPN / Hamachi / LAN / прямому IP).
+Готовая сборка **PvZ Fusion 4.1 + PvZ Fusion Co-op v0.13.5** для совместной игры на **2–4 игроков** по сети (Radmin VPN / Hamachi / LAN / прямому IP).
 
-> **Ищете PvZ Fusion 4.1 Co-op (кооп / мультиплеер мод на русском / английском)?** Скачайте архив PvZ-Fusion-Coop-0.13.4-Windows.zip из раздела **[Releases](https://github.com/nikitosvibecod410/PvZ-Fusion-Coop-0.12.13-Windows/releases/latest)** — всё уже настроено!
+> **Всё в 1 архиве**: скачайте **PvZ-Fusion-Coop-0.13.5-Windows.zip** из раздела **[Releases](https://github.com/nikitosvibecod410/PvZ-Fusion-Coop-0.12.13-Windows/releases/latest)** — распакуйте и запускайте!
 
 ---
 
-## Что исправлено и добавлено в v0.13.4
+## Что нового в v0.13.5
 
-- **Раз и навсегда исправлен баг с наложением и рассинхронизацией растений**:
-  - Восстановлена проверка занятости клетки (isFreeSet не отключает CheckBox при обычной посадке), чтобы второе растение больше никогда не ставилось «внутрь» уже прокачанного (Sunflower внутрь Twin Sunflower).
-  - В PlantStateSync + PlantRosterPlanner добавлена постоянная автосинхронизация состава лужайки с хостом (plant_roster): автоматическая перепривязка ID при одновременном скрещивании растений, удаление любых лишних дубликатов/фантомов и доспавн недостающих растений в порядке Host ID.
-  - При редком отказе клетки в гонке (plant_reject) солнце автоматически возвращается игроку.
-- **Исправлены бесконечные подарки и ошибки туториала (Present / TutorManager)** + правильная синхронизация направления растений (Towards).
-- **Работает бар прогресса волны у всех гостей** (InGameUI.LevProgress + LevelProgress.Update).
-- **Исправлены вылеты DollZombie.SummonZombie/FirstArmorFall и JalaStar.DieEvent**.
-- **Убрана 10-секундная заставка и музыка при запуске**: игра открывается сразу через [Start Co-op.cmd](Start%20Co-op.cmd) или PlantsVsZombiesRH.exe.
-- **Ноль искусственной задержки**: MotionBuffer.Delay = 0s, 50 Hz снимки зомби и волн, мгновенная посадка, отдельные инвентари и отдельный баланс солнца у каждого игрока при общих растениях и слияниях на лужайке.
+- **Добавлен русский язык (Русский / 
+u)**:
+  - Переведены интерфейс кооператива (меню хоста/входа, лобби на 2–4 игроков, тосты, настройки языка), режимы, кнопки, волны, растения, рецепты слияний и альманах (38 428 записей в CoopUI.ru.json, шрифт поддерживает всю кириллицу включая Ё, Ъ, Ы, Э).
+  - Русский включён по умолчанию; переключить язык (English / Русский / Українська) можно в правом верхнем углу главного меню (ЯЗЫК).
+- **Исправлены все баги предыдущих версий**: наложение/дублирование растений (PlantRosterPlanner + Sync.Place), бесконечные подарки, бар волны у гостей, вылеты DollZombie и JalaStar, убраны 10-секундная заставка и музыка, ноль искусственной задержки (MotionBuffer.Delay = 0s, 50 Hz снимки), раздельные колоды и отдельный баланс солнца.
 
 ---
 
 ## Как скачать и играть (2–4 игрока)
 
-1. Перейдите в **[Releases (последняя версия v0.13.4)](https://github.com/nikitosvibecod410/PvZ-Fusion-Coop-0.12.13-Windows/releases/latest)** и скачайте **PvZ-Fusion-Coop-0.13.4-Windows.zip** (полная игра с модом) или только **PvZCoop.dll** для обновления (BepInEx/plugins/PvZCoop/PvZCoop.dll).
-2. Распакуйте в любую папку (версия мода у всех игроков должна совпадать).
-3. Подключитесь с друзьями в одну сеть (**Radmin VPN**, **ZeroTier**, **Hamachi** или локальная сеть) и откройте Start Co-op.cmd (или PlantsVsZombiesRH.exe).
-4. Хост создаёт комнату (порт 27650 TCP), игроки подключаются по IP:порту хоста и запускают уровень.
+1. Скачайте **PvZ-Fusion-Coop-0.13.5-Windows.zip** в **[Releases (v0.13.5)](https://github.com/nikitosvibecod410/PvZ-Fusion-Coop-0.12.13-Windows/releases/latest)**.
+2. Распакуйте архив в любую папку (у всех игроков должна быть версия 0.13.5).
+3. Подключитесь с друзьями в одну сеть (**Radmin VPN**, **ZeroTier**, **Hamachi** или локальная сеть) и запустите Start Co-op.cmd или PlantsVsZombiesRH.exe.
+4. Хост создаёт сервер (порт 27650 TCP), игроки вводят IP:порт хоста и запускают уровень.
 
 ---
 
-**Теги для поиска**: PvZ Fusion Coop, PvZ Fusion 4.1 Multiplayer, Plants vs Zombies Fusion Co-op, PvZ Fusion кооператив, PvZ Fusion по сети, PvZCoop Windows.
+**Теги для поиска**: PvZ Fusion Coop, PvZ Fusion 4.1 Multiplayer, PvZ Fusion на русском, Plants vs Zombies Fusion Co-op, PvZ Fusion кооператив, PvZCoop Windows.
